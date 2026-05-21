@@ -39,7 +39,7 @@ To get a local copy up and running, follow these simple steps.
 #### 1\. Clone the Repository
 
 ```bash
-git clone [https://github.com/iiitiansamar/EasyShare.git]
+git clone [https://github.com/TanayTejaswi/EasyShare.git]
 cd EasyShare
 ```
 
